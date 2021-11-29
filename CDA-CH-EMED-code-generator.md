@@ -8,7 +8,7 @@ For more information about the underlying concept, see: [ART-DECOR to Java: Conc
 
 ## Swiss exchange formats
 
-In Switzerland, content profiles are known as exchange format. The eHealth Connector provides java packages, representing Swiss exchange formats that base on HL7 CDA R2. Some of them are defined in the Federal Office of Public Health (FOPH) regulations for the Federal Act on the Electronic Patient Record (EPRO).
+In Switzerland, content profiles are known as exchange format. The Husky library provides java packages, representing Swiss exchange formats that base on HL7 CDA R2. Some of them are defined in the Federal Office of Public Health (FOPH) regulations for the Federal Act on the Electronic Patient Record (EPRO).
 
 Currently, the only CDA-based exchange format is CDA-CH-EMED:
 
