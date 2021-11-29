@@ -38,6 +38,7 @@ Information about the Swiss EPR metadata and the provided value set definitions 
 
 1. Build the Husky library.
 2. Run the tests.
+3. Commit the modifications.
 
 ## How-to configure the code generator for a next version of published metadata
 
